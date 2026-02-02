@@ -1,0 +1,21 @@
+.barra {
+  background-color: black;
+  color: white;
+  padding: 3px;
+}
+.card-pokemon {
+  border-radius: 12px;
+  padding: 15px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tipo {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  margin-right: 5px;
+  color: white;
+  text-transform: uppercase;
+}

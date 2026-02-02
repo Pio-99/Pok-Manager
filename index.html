@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <title>PokeManager</title>
+</head>
+
+<body class="bg-light">
+
+  <div class="barra d-flex">
+
+    <h1 class="titulo m-0 h3 col-9">PokéManager</h1>
+
+    <div class="d-flex align-intems-center">
+      <div role="col-md-2 mx-1">
+        <input id="busca" class="form-control" type="text" placeholder="Buscar nome...">
+      </div>
+
+
+      <div class=" col-md-5 mx-1">
+        <select id="filtroTipo" class="form-select" placeholder="Todos os tipos">
+          <option value="all">Todos os tipos</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="container my-4">
+    <h3 class="fw-bold mb-4">&#129655 Meus favoritos</h3>
+    <hr>
+    <div id="favoritos" class="row g-2 mb-5"></div>
+
+
+    <h4>&#127760 Base de dados Global</h4>
+    <hr>
+    <div>
+      <div id="listaPokemons" class="row g-3">
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
